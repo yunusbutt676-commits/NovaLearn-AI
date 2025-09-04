@@ -1,0 +1,59 @@
+# =========================
+# Global ignores
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.lock
+*.sqlite
+__pycache__/
+*.pyc
+
+# =========================
+# Environment files
+# =========================
+.env
+*.env
+frontend/.env
+backend/.env
+ai-service/.env
+
+# =========================
+# Node.js / Frontend
+# =========================
+node_modules/
+dist/
+build/
+.cache/
+.next/
+out/
+*.tsbuildinfo
+
+# =========================
+# Python / AI-Service
+# =========================
+venv/
+.venv/
+ENV/
+env/
+*.egg-info/
+*.pkl
+*.db
+
+# =========================
+# VSCode / IDE
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Coverage / Testing
+# =========================
+coverage/
+.coverage
+.pytest_cache/
+jest-cache/
+jest-results/
